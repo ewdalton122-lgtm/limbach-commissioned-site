@@ -1,0 +1,12 @@
+Third-party notices
+
+Salesforce Lightning Design System (@salesforce-ux/design-system)
+https://github.com/salesforce-ux/design-system
+- CSS: BSD 3-Clause License. A scoped subset is bundled with the Try-it simulators.
+- Icons: Creative Commons Attribution-NoDerivatives 4.0 International
+  (https://github.com/salesforce-ux/licenses/blob/master/LICENSE-icons-images.txt).
+  Icons are used unmodified.
+  Icons by Salesforce, from the Salesforce Lightning Design System.
+
+Inter (@fontsource/inter): SIL Open Font License 1.1.
+IBM Plex Mono (@fontsource/ibm-plex-mono): SIL Open Font License 1.1.
